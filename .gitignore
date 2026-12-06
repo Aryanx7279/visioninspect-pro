@@ -1,0 +1,25 @@
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Environment & Secrets
+.env
+*.pem
+*.key
+credentials*.json
+
+# Company Dataset (Confidential - do not redistribute publicly)
+dataset/
+
+# Generated Outputs & Submission Packages (Reproducible locally)
+outputs/
+final_submission/
+VizExperts_Final_Submission/
+*.log
+.DS_Store
+Thumbs.db
